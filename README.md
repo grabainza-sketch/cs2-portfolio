@@ -22,3 +22,5 @@ Gabriel R. Abainza
 [Q2 Exercises](q2/Abainza_Gabriel_Exercises.py)
 
 [Q2 Exercises Second Set](q2/Abainza_Gabriel_Exercises2.py)
+
+[Q2 Exercises Third Set](q2/Abainza_Gabriel_Exercises3.py)
